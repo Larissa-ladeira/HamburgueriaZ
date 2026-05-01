@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Cores -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="orange_burger">#FF9800</color>
+    <color name="background_nude">#FFF3E0</color>
+    <color name="ic_launcher_background">#FFF3E0</color>
+
+    <!-- Strings -->
+    <string name="app_name">HamburgueriaZ</string>
+
+    <!-- Tema principal -->
+    <style name="Theme.HamburgueriaZ" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/black</item>
+        <!-- Adicione mais itens se precisar, ex: colorAccent, etc. -->
+    </style>
+
+    <!-- Estilos personalizados -->
+    <style name="EstiloTexto">
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:paddingTop">18dp</item>
+        <item name="android:paddingBottom">16dp</item>
+    </style>
+
+    <style name="RoundedImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
+    </style>
+
+</resources>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFF3E0">
+
+    <TextView
+        android:id="@+id/company_name_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#D84315"
+        android:text="HAMBURGUERIA Z"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:paddingTop="35dp"
+        android:paddingBottom="16dp"
+        android:includeFontPadding="false" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="vertical"
+        android:fadeScrollbars="false"
+        android:scrollbarThumbVertical="@android:color/darker_gray"
+        android:scrollbarSize="6dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DESTAQUES DO DIA"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="#5D4037"
+                android:layout_marginBottom="8dp"/>
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="horizontal"
+                android:fadeScrollbars="false"
+                android:scrollbarThumbHorizontal="@android:color/darker_gray"
+                android:scrollbarSize="6dp"
+                android:paddingBottom="12dp">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card_xtudo"
+                        android:layout_width="180dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        app:cardCornerRadius="12dp"
+                        app:strokeWidth="4dp"
+                        app:strokeColor="#D84315">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="12dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="130dp"
+                                android:src="@drawable/hamburguer_comum"
+                                android:scaleType="fitCenter" />
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="X-Burguer\nR$ 20,00"
+                                android:gravity="center"
+                                android:textStyle="bold"
+                                android:textColor="#5D4037"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:id="@+id/card_especial"
+                        android:layout_width="180dp"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="8dp"
+                        app:cardCornerRadius="12dp"
+                        app:strokeColor="#D84315"
+                        app:strokeWidth="0dp">
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical"
+                            android:padding="12dp">
+                            <ImageView
+                                android:layout_width="match_parent"
+                                android:layout_height="130dp"
+                                android:src="@drawable/hamburguer_especial"
+                                android:scaleType="fitCenter" />
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:text="Especial Burger\nR$ 23,90"
+                                android:gravity="center"
+                                android:textStyle="bold"
+                                android:textColor="#5D4037"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/name_input"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="Nome do Cliente" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <CheckBox android:id="@+id/bacon_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Bacon (+ R$ 2,00)" android:layout_marginTop="8dp"/>
+            <CheckBox android:id="@+id/cheese_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Queijo (+ R$ 2,00)" />
+            <CheckBox android:id="@+id/onion_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Onion Rings (+ R$ 3,00)" />
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="QUANTIDADE" android:gravity="center" android:layout_marginTop="16dp" android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:orientation="horizontal">
+                <com.google.android.material.button.MaterialButton android:id="@+id/subtract_button" android:layout_width="60dp" android:layout_height="60dp" android:text="-" app:backgroundTint="#D84315"/>
+                <TextView android:id="@+id/quantity_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:textSize="24sp" android:padding="20dp"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/add_button" android:layout_width="60dp" android:layout_height="60dp" android:text="+" app:backgroundTint="#D84315"/>
+            </LinearLayout>
+
+            <TextView android:id="@+id/summary_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Resumo do pedido" android:layout_marginTop="16dp" android:padding="8dp" android:background="#F5F5F5" android:textColor="#5D4037"/>
+            <TextView android:id="@+id/total_text" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Total: R$ 20,00" android:textSize="22sp" android:textStyle="bold" android:gravity="center" android:textColor="#D84315" android:layout_marginTop="8dp"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/send_button"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="ENVIAR PEDIDO"
+                android:layout_marginTop="16dp"
+                app:backgroundTint="#5D4037"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
